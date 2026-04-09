@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heladería Artesanal Lima | Sabores Naturales</title>
+    <style>
+        /* Estilos Generales */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #ffb7c5; /* Rosa suave */
+            padding: 1rem 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #fff;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        section { padding: 60px 20px; max-width: 1000px; margin: auto; }
+
+        h2 { color: #d63384; text-align: center; border-bottom: 2px solid #ffb7c5; padding-bottom: 10px; }
+
+        /* Inicio */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1501443762994-82bd5dabb892?auto=format&fit=crop&w=1000&q=80');
+            background-size: cover;
+            height: 400px;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        /* Cartas de Helados */
+        .grid-cartas {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            border: 1px solid #eee;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        /* Receta */
+        .receta-box {
+            background-color: #fdf2f4;
+            padding: 20px;
+            border-left: 5px solid #d63384;
+            border-radius: 5px;
+        }
+
+        /* Equipo */
+        .equipo-container {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .miembro { text-align: center; margin: 10px; }
+        .miembro img { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; }
+
+        /* Mapa */
+        .mapa-container iframe {
+            width: 100%;
+            height: 450px;
+            border: 0;
+            border-radius: 15px;
+        }
+
+        footer { background: #333; color: white; text-align: center; padding: 20px 0; margin-top: 20px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Helados Artesanales "Lima Fría"</h1>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#cartas">Nuestra Carta</a>
+            <a href="#receta">Receta Secreta</a>
+            <a href="#equipo">Equipo</a>
+            <a href="#mapa">Encuéntranos</a>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <h2>Bienvenidos al sabor real</h2>
+        <p>Helados hechos con frutas del día y amor 100% peruano.</p>
+    </section>
+
+    <section id="cartas">
+        <h2>Nuestras Joyas (Cartas)</h2>
+        <div class="grid-cartas">
+            <div class="card">
+                <h3>Lúcuma Delicia</h3>
+                <p>La fruta de oro de los Incas convertida en crema pura.</p>
+                <strong>S/ 12.00</strong>
+            </div>
+            <div class="card">
+                <h3>Chirimoya Alegre</h3>
+                <p>Textura sedosa con trozos de fruta fresca.</p>
+                <strong>S/ 12.00</strong>
+            </div>
+            <div class="card">
+                <h3>Chocolate de Cusco 70%</h3>
+                <p>Para los amantes del cacao intenso y artesanal.</p>
+                <strong>S/ 14.00</strong>
+            </div>
+        </div>
+    </section>
+
+    <section id="receta">
+        <h2>Nuestra Receta Base</h2>
+        <div class="receta-box">
+            <p><strong>Ingredientes:</strong> Crema de leche fresca, leche condensada artesanal, esencia de vainilla natural y mucha fruta de estación.</p>
+            <p><strong>Elaboración:</strong> Mezclamos los ingredientes a baja velocidad para evitar cristales de hielo, logrando esa textura "cremosa" que nos caracteriza. ¡Sin preservantes!</p>
+        </div>
+    </section>
+
+    <section id="equipo">
+        <h2>El Corazón de la Heladería</h2>
+        <div class="equipo-container">
+            <div class="miembro">
+                <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=200&q=80" alt="Chef Heladero">
+                <h3>Andrés</h3>
+                <p>Maestro Heladero</p>
+            </div>
+            <div class="miembro">
+                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80" alt="Atención">
+                <h3>María</h3>
+                <p>Experta en Sabores</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="mapa">
+        <h2>Visítanos en Lima</h2>
+        <p>Estamos en el corazón de Miraflores para refrescar tu día.</p>
+        <div class="mapa-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m18!1m12!1m3!1d3900.757041724647!2d-77.031525!3d-12.121303!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c8196e1a0b9d%3A0x600f73620f4b5952!2sParque%207%20de%20Junio%20(Parque%20Kennedy)!5e0!3m2!1ses!2spe!4v1700000000000!5m2!1ses!2spe" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Helados Lima Fría - Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
